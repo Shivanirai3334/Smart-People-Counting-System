@@ -1,0 +1,51 @@
+
+.panel {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.panelHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.panelHeading h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.panelHeading p {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.systemRow {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 0;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 12px;
+  gap: 12px;
+}
+
+.systemRow span {
+  color: #64748b;
+}
+
+.systemRow strong {
+  font-size: 11px;
+  text-align: right;
+}
+
+.onlineText {
+  color: #16a34a;
+}
+
+.pausedText {
+  color: #dc2626;
+}

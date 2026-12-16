@@ -1,0 +1,70 @@
+
+.statCard {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+}
+
+.highlightCard {
+  border: 1px solid #bfdbfe;
+  background: #f8fbff;
+}
+
+.statTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.statTop span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.statCard h2 {
+  font-size: 30px;
+  margin: 20px 0 8px;
+}
+
+.statCard p {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.statIcon {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border-radius: 9px;
+  font-size: 20px;
+}
+
+.green {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.red {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.blue {
+  background: #dbeafe;
+  color: #2563eb;
+}
+
+.purple {
+  background: #f3e8ff;
+  color: #9333ea;
+}
+
+.positive {
+  color: #16a34a !important;
+}
+
+.negative {
+  color: #dc2626 !important;
+}
