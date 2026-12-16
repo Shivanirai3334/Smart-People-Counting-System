@@ -1,0 +1,78 @@
+
+.panel {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.panelHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.panelHeading h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.panelHeading p {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.todayLabel {
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 10px;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.chart {
+  height: 180px;
+  display: flex;
+  justify-content: space-around;
+  align-items: end;
+  border-bottom: 1px solid #e5e7eb;
+  padding: 10px 5px 0;
+}
+
+.chartColumn {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  gap: 10px;
+}
+
+.chartBar {
+  width: 28px;
+  min-height: 5px;
+  background: #3b82f6;
+  border-radius: 5px 5px 0 0;
+}
+
+.chartColumn span {
+  font-size: 10px;
+  color: #64748b;
+}
+
+.chartLegend {
+  font-size: 10px;
+  color: #64748b;
+  margin-top: 18px;
+}
+
+.chartLegend span {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  background: #3b82f6;
+  margin-right: 6px;
+  border-radius: 2px;
+}

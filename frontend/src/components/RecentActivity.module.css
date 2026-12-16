@@ -1,0 +1,97 @@
+
+.panel {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.panelHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.panelHeading h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.panelHeading p {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.viewBtn {
+  background: #eff6ff;
+  color: #2563eb;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+}
+
+.activityItem {
+  display: flex;
+  align-items: center;
+  padding: 13px 0;
+  border-bottom: 1px solid #f1f5f9;
+  gap: 12px;
+}
+
+.activityIcon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  font-size: 18px;
+}
+
+.entry {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.exit {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.activityDetails {
+  flex: 1;
+}
+
+.activityDetails h4 {
+  font-size: 12px;
+  margin-bottom: 5px;
+}
+
+.activityDetails p {
+  font-size: 10px;
+  color: #94a3b8;
+}
+
+.entryLabel,
+.exitLabel {
+  font-size: 10px;
+  padding: 5px 9px;
+  border-radius: 5px;
+}
+
+.entryLabel {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.exitLabel {
+  background: #fee2e2;
+  color: #dc2626;
+}

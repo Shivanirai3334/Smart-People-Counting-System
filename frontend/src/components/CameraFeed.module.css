@@ -1,0 +1,106 @@
+
+.panel {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 22px;
+  min-width: 0;
+}
+
+.panelHeading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.panelHeading h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.panelHeading p {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+.cameraStatus {
+  background: #dcfce7;
+  color: #16a34a;
+  padding: 6px 10px;
+  border-radius: 5px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.cameraScreen {
+  background: #111827;
+  height: 270px;
+  border-radius: 9px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.cameraPlaceholder {
+  text-align: center;
+  color: white;
+}
+
+.cameraSymbol {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.cameraPlaceholder h3 {
+  font-size: 17px;
+  margin-bottom: 8px;
+}
+
+.cameraPlaceholder p {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.cameraPlaceholder span {
+  display: inline-block;
+  margin-top: 15px;
+  font-size: 10px;
+  color: #60a5fa;
+  letter-spacing: 2px;
+}
+
+.cameraOverlay {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  justify-content: space-between;
+  color: #22c55e;
+  font-size: 10px;
+}
+
+.cameraFooter {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #64748b;
+  margin-top: 16px;
+}
+
+.smallDot {
+  display: inline-block;
+  width: 7px;
+  height: 7px;
+  background: #16a34a;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+@media (max-width: 600px) {
+  .cameraFooter {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
