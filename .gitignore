@@ -1,0 +1,27 @@
+# Node.js
+node_modules/
+.env
+.env.local
+dist/
+build/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Machine Learning Models
+*.pt
+*.onnx
+
+# Operating System
+.DS_Store
+Thumbs.db
